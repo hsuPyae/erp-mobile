@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reports</title>
+  <link href="./output.css" rel="stylesheet">
+  <script src="js/components/tabbar.js" type="module"></script>
+  <script src="js/reports/reports.js" type="module"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 flex flex-col h-screen">
+
+  <!-- Top Bar (Left-aligned) -->
+  <header class="bg-blue-500 text-white px-4 py-3 shadow-md flex justify-between items-center">
+    <h1 class="text-lg font-semibold">Reports</h1>
+    <div class="text-sm font-medium" id="username"></div>
+  </header>
+
+  <!-- Main Section -->
+  <main class="flex-1 flex items-center justify-center px-4">
+    <div class="flex flex-col items-center space-y-5 mt-4 w-full max-w-sm">
+
+      <button id="summary-btn" class="w-full bg-white/70 backdrop-blur-md border border-gray-200 text-gray-800 font-semibold py-3 rounded-xl shadow-md hover:bg-blue-600 hover:text-white transition-all">
+        📊 Sale Summary
+      </button>
+
+      <button id="details-btn" class="w-full bg-white/70 backdrop-blur-md border border-gray-200 text-gray-800 font-semibold py-3 rounded-xl shadow-md hover:bg-blue-600 hover:text-white transition-all">
+        📋 Sale Details
+      </button>
+
+      <button id="history-btn" class="w-full bg-white/70 backdrop-blur-md border border-gray-200 text-gray-800 font-semibold py-3 rounded-xl shadow-md hover:bg-blue-600 hover:text-white transition-all">
+        🛍️ Sale History
+      </button>
+
+    </div>
+  </main>
+
+  <!-- Tab Bar (Injected via JS) -->
+  <nav id="tab-bar" class="bg-white shadow-lg fixed bottom-0 w-full flex justify-around py-3 px-2 border-t border-gray-200">
+    <!-- Dynamic content from tabbar.js -->
+  </nav>
+
+</body>
+</html>

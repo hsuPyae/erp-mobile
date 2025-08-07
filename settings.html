@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link href="./output.css" rel="stylesheet"> <!-- Tailwind Build CSS -->
+    <script src="js/pages/settings.js" type="module"></script> <!-- Settings JS -->
+</head>
+
+<body class="bg-gray-100 flex flex-col h-screen">
+
+    <!-- Top Bar -->
+    <header class="bg-blue-500 text-white p-4 flex justify-between items-center shadow-md">
+        <h1 class="text-lg font-semibold">Settings</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow p-6 flex flex-col items-center space-y-4 overflow-y-auto">
+
+        <!-- Reset All Section -->
+        <div class="bg-white shadow-md rounded-lg p-6 w-full max-w-md">
+            <h2 class="text-xl font-semibold mb-4">Reset All</h2>
+            <p class="text-gray-600 mb-4">This will clear all local data and reset the app to its default state.</p>
+
+            <button
+                id="resetButton"
+                class="bg-red-500 text-white px-6 py-3 rounded-md hover:bg-red-600 transition w-full">
+                ↻ Reset All
+            </button>
+        </div>
+
+        <!-- App Version Section -->
+        <div class="bg-white shadow-md rounded-lg p-6 w-full max-w-md">
+            <h2 class="text-xl font-semibold mb-4">Version</h2>
+            <p class="text-gray-600 mb-4">App: <span id="appVersion"></span></p>
+            <p class="text-gray-600 mb-4">Cache: <span id="cacheVersion"></span></p>
+            <p class="text-gray-600 mb-4">DB: <span id="idxDBVersion"></span></p>
+        </div>
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav id="tab-bar" class="bg-white shadow-lg fixed bottom-0 w-full flex justify-around py-3 px-2 border-t border-gray-200">
+
+        <!-- Add dynamic content for the tab bar -->
+    </nav>
+
+    <script src="js/components/tabbar.js" type="module"></script>
+
+</body>
+
+</html>

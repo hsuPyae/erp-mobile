@@ -1,0 +1,12 @@
+{
+  "API_HOST": "https://apisix-sit-rnd.frontiir.net",
+  "HEADERS": {
+    "Content-Type": "application/x-www-form-urlencoded",
+    "Authorization": "Bearer 7c408592e82e6e56ac01f269c3f675f1",
+    "X-Username": "erp-mobile"
+  },
+  "AUTH_PARAMS": {
+    "grant_type": "password",
+    "client_id": "erp-mobile"
+  }
+}

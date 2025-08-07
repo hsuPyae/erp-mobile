@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link href="./output.css" rel="stylesheet"> <!-- Tailwind Build CSS -->
+</head>
+
+<body class="bg-gray-100 flex flex-col h-screen">
+
+    <!-- Top Bar -->
+    <header class="bg-blue-500 text-white p-4 flex justify-between items-center shadow-md">
+        <h1 class="text-lg font-semibold">Profile</h1>
+        <div class="flex items-center space-x-4">
+            <span id="username" class="text-sm font-medium"></span> <!-- Username for Greeting -->
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow p-6 flex flex-col items-start space-y-4 overflow-y-auto">
+        <!-- Profile Section -->
+        <div class="w-full max-w-2xl bg-white/70 backdrop-blur-md shadow-xl p-6 space-y-6 rounded-xl border border-gray-200">
+            <!-- bg-white shadow-md rounded-lg p-6 w-full max-w-md flex flex-col items-start space-y-6 -->
+            <!-- Profile Icon and Name -->
+            <div class="flex items-center space-x-4">
+                <!-- Profile Icon (Smaller size) -->
+                <div class="w-16 h-16 bg-gray-300 rounded-full flex items-center justify-center">
+                    <span class="text-3xl text-white">👤</span> <!-- Smaller Profile Icon -->
+                </div>
+                <!-- Greeting Name Beside Icon -->
+                <div class="text-left">
+                    <h2 id="greeting" class="text-1xl font-semibold"></h2> <!-- Dynamic Greeting -->
+                </div>
+            </div>
+
+            <!-- Settings Button -->
+            <div class="w-full text-left">
+                <a href="settings.html">
+                    <button class="bg-blue-500 text-white px-4 py-2 rounded-full shadow-lg transition">
+                        🛠️ Settings
+                    </button>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Tab Bar -->
+    <nav id="tab-bar" class="bg-white shadow-lg fixed bottom-0 w-full flex justify-around py-3 px-2 border-t border-gray-200">
+
+        <!-- Add dynamic content for the tab bar -->
+    </nav>
+
+    <script src="js/components/tabbar.js" type="module"></script>
+
+    <script src="js/pages/profile.js" type="module"></script>
+
+</body>
+
+</html>

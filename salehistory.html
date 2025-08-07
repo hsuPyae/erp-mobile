@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sales History Report</title>
+  <link rel="stylesheet" href="./output.css" />
+  <script type="module" src="js/reports/salehistory.js"></script>
+
+</head>
+<body class="bg-gray-100 flex flex-col h-screen">
+  <!-- Header -->
+  <header class="bg-blue-600 text-white p-4 flex justify-between items-center shadow-md">
+    <h1 class="text-lg font-semibold">Sales History</h1>
+    <button onclick="goBack()" class="px-4 py-2">◀ Go Back</button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="p-4 overflow-y-auto flex-grow space-y-4" id="sales-history-container">
+    <!-- Cards will render here -->
+  </main>
+
+  <script>
+    function goBack() {
+      window.history.back();
+    }
+  </script>
+</body>
+</html>

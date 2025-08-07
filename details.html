@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Details Report</title>
+  <script src="js/reports/details.js" type="module"></script>
+  <link href="./output.css" rel="stylesheet" />
+</head>
+<body class="bg-gray-100 flex flex-col h-screen">
+
+  <!-- Header -->
+  <header class="bg-blue-500 text-white p-4 flex justify-between items-center shadow-md">
+    <h1 class="text-lg font-semibold">Sales Details</h1>
+    <button onclick="goBack()" class="px-4 py-2">◀ Go Back</button>
+  </header>
+
+  <!-- Grand Totals (Fixed on Top) -->
+  <div class="bg-white p-4 shadow-md flex justify-between sticky top-0 z-10">
+    <p class="text-lg font-bold text-gray-700">T. Qty: <span id="total-qty" class="text-blue-500">0</span></p>
+    <p class="text-lg font-bold text-gray-700">T. Discount: <span id="total-discount" class="text-red-500">0</span></p>
+    <p class="text-lg font-bold text-gray-700">T. Amount: <span id="total-amount" class="text-green-600">0</span></p>
+  </div>
+
+  <!-- Main Content -->
+  <main class="flex-grow p-4 flex flex-col">
+    <!-- Scrollable Grid Container -->
+    <div class="bg-white shadow-md rounded-lg flex-grow overflow-y-auto max-h-[70vh] p-2 space-y-1">
+        <!-- Grid Header -->
+        <div class="grid grid-cols-4 bg-gray-200 sticky top-0 text-sm font-semibold text-gray-700 border-b">
+            <div class="px-4 py-2">Product</div>
+            <div class="px-4 py-2 text-right">Qty</div>
+            <div class="px-4 py-2 text-right">Discount</div>
+            <div class="px-4 py-2 text-right">Amount</div>
+        </div>
+
+        <!-- Grid Body -->
+        <div id="details-grid-body" class="divide-y"></div>
+    </div>
+  </main>
+
+  <script>
+    function goBack() {
+      window.history.back();
+    }
+  </script>
+</body>
+</html>

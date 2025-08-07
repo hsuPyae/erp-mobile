@@ -1,0 +1,8 @@
+services:
+  pwa:
+    build: .
+    ports:
+      - "8200:8200"
+    volumes:
+      - .:/app
+    restart: unless-stopped
